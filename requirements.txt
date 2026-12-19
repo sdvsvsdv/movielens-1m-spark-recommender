@@ -1,0 +1,7 @@
+# packages for the Streamlit dashboard (app.py) - no Java or PySpark needed
+# the notebook installs PySpark 3.5.3 itself on Google Colab
+streamlit>=1.50
+pandas
+numpy
+altair
+pyarrow

@@ -1,0 +1,9 @@
+{
+  "best_ranking_model": "Item-Based CF",
+  "best_rating_model": "ALS (Matrix Factorization)",
+  "reason": "Item-based CF uses real co-rating patterns: movies liked by the same people get high similarity. With many ratings per movie in MovieLens 1M these neighbourhoods are reliable, and each recommendation is easy to explain ('because you liked X').",
+  "rating_reason": "ALS is trained to minimise the squared rating error, which is exactly what RMSE measures, so it has the lowest RMSE.",
+  "note": "A low RMSE does not guarantee a good top-10 list: RMSE is only measured on movies the user really rated, while ranking must pick 10 movies out of 2,360 candidates. This is the ALS trade-off: explicit ALS learns to minimise the squared rating error, not the order of the top 10, so it can predict stars well and still rank below a neighbour-based model.",
+  "relevance_threshold": 4.0,
+  "k": 10
+}

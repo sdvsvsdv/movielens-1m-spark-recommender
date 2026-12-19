@@ -1,0 +1,10 @@
+{
+  "num_ratings": 1000209,
+  "num_users": 6040,
+  "num_movies": 3883,
+  "num_movies_rated": 3706,
+  "avg_rating": 3.582,
+  "sparsity_pct": 95.53,
+  "median_ratings_per_user": 96.0,
+  "median_ratings_per_movie": 123.0
+}
